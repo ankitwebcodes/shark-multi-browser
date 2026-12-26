@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Shark Browser</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src data:">
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="home.css"></head><body>
+<header id="sea"><canvas></canvas><h1>Shark</h1><p id="seaText"></p><div id="fins"></div></header>
+<main>
+  <div id="bar">
+    <label class="search" data-i="search"><input id="q" placeholder="Search profiles, tags or IPs" aria-label="Search profiles"></label>
+    <div id="tags"></div>
+    <div id="view" role="radiogroup" aria-label="Layout"><button class="icon" role="radio" data-v="list" data-i="list" aria-label="List" title="List"></button><button class="icon" role="radio" data-v="cards" data-i="cards" aria-label="Cards" title="Cards"></button></div>
+    <button class="btn" id="bulk" data-i="layers">Create many</button>
+    <button class="btn go" id="new" data-i="plus">New profile</button>
+  </div>
+  <div id="picked" hidden><span></span><select id="pStatus" aria-label="Set status"></select><button class="btn" id="pOpen">Open</button><button class="btn" id="pClose">Close</button><button class="btn" id="pDel">Delete</button><button class="btn" id="pNone">Clear</button></div>
+  <div id="cols"></div>
+  <div id="list"></div>
+  <div id="empty" hidden></div>
+</main>
+<div id="menu" popover role="menu"></div>
+<aside id="notes" inert>
+  <div class="nh"><div><h2>Notes</h2><p id="nwho"></p></div><button class="icon" id="nx" data-i="x" aria-label="Close notes"></button></div>
+  <div class="nb"><p class="enc" data-i="lock"><span id="nstate"></span></p>
+  <div id="accounts"></div><button class="btn" id="addAcc" data-i="plus">Add a login</button>
+  <label>Anything else<textarea id="ntext" rows="8" placeholder="Post ideas, client details, recovery emails"></textarea></label></div>
+</aside>
+<dialog id="pal"><input id="palq" placeholder="Jump to a profile" aria-label="Jump to a profile" autocomplete="off"><div id="palr" role="listbox"></div></dialog>
+<dialog id="dlg"><form method="dialog" autocomplete="off">
+  <div class="stagebox"><div id="dev"><i class="lights"></i><b></b><span class="scr"></span></div><p id="devText"></p></div>
+  <div class="fields">
+    <h2></h2>
+    <div class="row one"><label>Name<input id="fName" maxlength="80"></label></div>
+    <div class="row many"><label>Name starts with<input id="fBase" value="Profile"></label><label>How many<input id="fCount" type="number" min="1" max="10000" value="10"></label></div>
+    <div class="lab">Browse as</div>
+    <div id="kinds" role="radiogroup" aria-label="Browse as"></div>
+    <div id="models" role="radiogroup" aria-label="Phone model"></div>
+    <div class="row one"><div><div class="lab">Colour</div><div id="colors"></div></div></div>
+    <label>Tags, separated by commas<input id="fTags" placeholder="facebook, client a"></label>
+    <div class="one" id="proxyBox">
+      <div class="lab">Proxy</div>
+      <input id="fPaste" placeholder="Paste host:port:username:password">
+      <div class="grid"><select id="fType" aria-label="Proxy type"><option value="">No proxy</option><option value="http">HTTP</option><option value="https">HTTPS</option><option value="socks5">SOCKS5</option><option value="socks4">SOCKS4</option></select>
+      <input id="fHost" placeholder="Host" aria-label="Proxy host"><input id="fPort" placeholder="Port" aria-label="Proxy port" inputmode="numeric">
+      <input id="fUser" placeholder="Username" aria-label="Proxy username"><input id="fPass" type="password" placeholder="Password" aria-label="Proxy password"><button type="button" class="btn" id="fTest">Test proxy</button></div>
+      <p id="testOut" role="status"></p>
+    </div>
+    <label class="many">Proxies, one per line. The first goes to the first profile, and so on.<textarea id="fProxies" rows="5" placeholder="host:port:username:password"></textarea></label>
+    <p id="err" role="alert"></p>
+    <div class="end"><button type="button" class="btn" id="cancel">Cancel</button><button class="btn go" id="saveBtn"></button></div>
+  </div>
+</form></dialog>
+<div id="toast" role="status"></div>
+<script src="common.js"></script><script src="home.js"></script></body></html>

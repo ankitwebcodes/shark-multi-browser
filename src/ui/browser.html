@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Shark Browser</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src data:">
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="browser.css"></head><body>
+<header>
+  <div id="strip"><button id="who" title="All profiles"></button><div id="tabs" role="tablist"></div><button class="icon" id="add" data-i="plus" aria-label="New tab" title="New tab"></button>
+    <div id="winbtns" hidden><button class="wb" id="wmin" data-i="min" aria-label="Minimize"></button><button class="wb" id="wmax" data-i="max" aria-label="Maximize"></button><button class="wb close" id="wclose" data-i="x" aria-label="Close"></button></div>
+  </div>
+  <div id="tools">
+    <button class="icon" id="back" data-i="back" aria-label="Back"></button><button class="icon" id="forward" data-i="forward" aria-label="Forward"></button><button class="icon" id="reload" data-i="reload" aria-label="Reload"></button><button class="icon" id="home" data-i="home" aria-label="Home" title="Home"></button>
+    <form id="addr"><button type="button" class="icon" id="star" data-i="star" aria-label="Bookmark this page" title="Bookmark"></button><input id="url" placeholder="Search or type an address" aria-label="Address" spellcheck="false" autocomplete="off"></form>
+    <form id="find" hidden><input placeholder="Find in page" aria-label="Find in page"><span></span><button type="button" class="icon" data-i="x" aria-label="Close find"></button></form>
+    <div id="ext"></div>
+    <button id="ip" title="Click to check again"></button>
+    <button class="icon" id="more" data-i="more" aria-label="More" title="More"></button>
+  </div><i id="load"></i>
+  <div id="sugg" role="listbox" hidden></div>
+</header>
+<div id="frame" hidden><i class="notch"></i><div id="phonebar"><span class="time"></span><span class="icons"></span></div><div id="phonenav"><button data-i="back" aria-label="Back"></button><button data-i="forward" aria-label="Forward"></button><button data-i="home" aria-label="Home"></button><button id="ptabs" aria-label="Tabs"></button><button id="pmore" data-i="more" aria-label="More"></button></div></div>
+<div id="shot" hidden></div>
+<section id="start"><div class="in"><h1></h1><p id="hello"></p><div id="sites"></div></div></section>
+<section id="oops" hidden><div class="in"><h1></h1><p></p><small></small><button class="btn go">Try again</button></div></section>
+<section id="page" hidden></section>
+<div id="toast" role="status"></div>
+<script src="common.js"></script><script src="browser.js"></script></body></html>

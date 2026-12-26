@@ -1,0 +1,5 @@
+{ "manifest_version": 3, "name": "Shark Test Ext", "version": "1.2.0", "description": "A tiny extension used by the tests.",
+  "action": { "default_title": "Shark Test", "default_icon": { "16": "icons/i.png" } },
+  "icons": { "16": "icons/i.png" },
+  "content_scripts": [{ "matches": ["<all_urls>"], "js": ["cs.js"], "run_at": "document_idle" }],
+  "options_page": "options.html" }

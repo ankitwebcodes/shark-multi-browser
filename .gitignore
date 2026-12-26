@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+out/
+
+# local data / logs
+*.log
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+
+# test scratch
+/tmp/

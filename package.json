@@ -1,0 +1,29 @@
+{
+  "name": "shark-browser",
+  "productName": "Shark Browser",
+  "version": "0.3.0",
+  "description": "Unlimited separate browser profiles, each with its own logins, proxy, device and encrypted notes.",
+  "main": "src/main/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test --test-timeout=30000 --test-force-exit test/unit.test.js",
+    "test:app": "xvfb-run -a node test/app.e2e.js",
+    "dist:mac": "node build/package.mjs mac",
+    "dist:win": "node build/package.mjs win",
+    "dist:linux": "node build/package.mjs linux"
+  },
+  "dependencies": {
+    "electron-chrome-extensions": "^4.10.0",
+    "socks": "^2.8.11"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "@fontsource-variable/big-shoulders-display": "^5.3.1",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "electron": "^45.8.2",
+    "playwright-core": "^1.66.1"
+  },
+  "homepage": "https://github.com/influencersachin/shark-browser",
+  "license": "MIT"
+}
